@@ -268,6 +268,7 @@
         <div class="social-links">
             <a href="https://github.com/novacoin-project" target="_blank">GitHub Dev</a>
             <a href="https://github.com/nova-coin" target="_blank">GitHub Community</a>
+			<a href="mailto:novacoin_ru@protonmail.com">Email</a>
             <a href="https://t.me/NovaCoin_News" target="_blank">Telegram</a>
             <a href="https://discord.gg/6juXnsSkGa" target="_blank">Discord</a>
             <a href="https://bitcointalk.org/index.php?topic=5189560.0" target="_blank">Bitcointalk</a>
@@ -483,11 +484,11 @@
                 poolsPane.dataset.tab = 'pools';
                 poolsPane.innerHTML = `
                     <div class="tab-item">
-                        <div><div class="item-name">SVCPool</div><div class="item-desc">${lang === 'ru' ? 'Стейкинг пул' : 'PoS staking pool'}</div></div>
-                        <a href="https://svcpool.io/" target="_blank" class="btn btn-outline">${visitText}</a>
+                        <div><div class="item-name">pool.novacoin.org</div><div class="item-desc">${lang === 'ru' ? 'Официальный PoW пул' : 'Official PoW mining pool'}</div></div>
+                        <a href="https://pool.nova-coin.org/" target="_blank" class="btn btn-outline">${visitText}</a>
                     </div>
                     <div class="tab-item">
-                        <div><div class="item-name">PoW Pools</div><div class="item-desc">${lang === 'ru' ? 'Список PoW пулов' : 'Full list of PoW mining pools'}</div></div>
+                        <div><div class="item-name">miningpoolstats.stream</div><div class="item-desc">${lang === 'ru' ? 'Другие PoW пулы' : 'Other PoW mining pools'}</div></div>
                         <a href="https://miningpoolstats.stream/novacoin" target="_blank" class="btn btn-outline">${visitText}</a>
                     </div>`;
                 tabContent.appendChild(poolsPane);
@@ -497,11 +498,11 @@
                 explorersPane.dataset.tab = 'explorers';
                 explorersPane.innerHTML = `
                     <div class="tab-item">
-                        <div><div class="item-name">eIquidus</div><div class="item-desc">Block explorer</div></div>
+                        <div><div class="item-name">eIquidus</div><div class="item-desc">Official block explorer</div></div>
                         <a href="http://nova.y-chain.net" target="_blank" class="btn btn-outline">${openText}</a>
                     </div>
                     <div class="tab-item">
-                        <div><div class="item-name">cryptoID</div><div class="item-desc">Block explorer</div></div>
+                        <div><div class="item-name">cryptoID</div><div class="item-desc">Alternative explorer</div></div>
                         <a href="https://chainz.cryptoid.info/nvc/" target="_blank" class="btn btn-outline">${openText}</a>
                     </div>
                     <div class="tab-item">
